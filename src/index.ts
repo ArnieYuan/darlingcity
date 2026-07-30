@@ -1,4 +1,5 @@
 import { initVanroll } from '@ArnieYuan/vanroll_app';
+import { t } from './i18n';
 
 window.addEventListener('load', () => {
     const root = document.getElementById('app-root');
@@ -12,7 +13,7 @@ window.addEventListener('load', () => {
         gallery.style.backgroundColor = '#8dd7f2';
 
         const title = document.createElement('h1');
-        title.innerText = 'Click to Start';
+        title.innerText = t('Click to Start');
         gallery.appendChild(title);
 
         const btnContainer = document.createElement('div');
@@ -24,9 +25,9 @@ window.addEventListener('load', () => {
         gallery.appendChild(btnContainer);
 
         const categories = [
-            { name: 'Animal', file: 'animal.json', icon: '🐾' },
-            { name: 'Count', file: 'count.json', icon: '🔢' },
-            { name: 'Drawing', file: 'drawing.json', icon: '🎨' }
+            { name: t('Animal'), file: 'animal.json', icon: '🐾' },
+            { name: t('Count'), file: 'count.json', icon: '🔢' },
+            { name: t('Drawing'), file: 'drawing.json', icon: '🎨' }
         ];
 
         categories.forEach(cat => {
